@@ -1,0 +1,23 @@
+{
+  "validation": "local structural checks only; official CLI unavailable, npm DNS failed",
+  "schema": "spec-driven",
+  "change": "add-research-query-explorer-soars",
+  "capabilities": 14,
+  "requirements": 64,
+  "scenarios": 132,
+  "open_tasks": 62,
+  "checks": [
+    "delta heading",
+    "unique requirement IDs",
+    "normative wording",
+    "description <= 500 characters",
+    "at least one four-hash scenario per requirement",
+    "WHEN/THEN per scenario",
+    "proposal/spec capability parity",
+    "complete requirement/task ID traceability",
+    "unique task IDs, all unchecked",
+    "source byte-for-byte preserved"
+  ],
+  "official_cli_status": "NOT_RUN",
+  "source_sha256": "8e84f83f1149bb5b7c90f78833262dcb322fa39a4371405acdd8ef6413db6952"
+}
